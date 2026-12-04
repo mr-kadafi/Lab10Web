@@ -1,4 +1,4 @@
-# Praktikum 10 — PHP OOP DAN FRAMEWORK MODULAR
+# Praktikum 10 — PHP OOP dan Framework Modular
 
 ## Identitas Praktikum
 
@@ -15,11 +15,12 @@
 
 ## 1. Deskripsi Project
 
-Project ini merupakan implementasi pemrograman web menggunakan konsep Object-Oriented Programming (OOP) pada PHP dan struktur aplikasi modular.
+Project ini merupakan implementasi pemrograman web menggunakan konsep *Object-Oriented Programming* (OOP) pada PHP serta struktur aplikasi modular.
 
-Aplikasi ini mengintegrasikan class `Database` untuk mengelola koneksi dan operasi database serta class `Form` untuk membangun formulir secara dinamis. Aplikasi juga menerapkan konsep modular dengan memisahkan file berdasarkan fungsi, yaitu class, module, dan template.
+Aplikasi ini mengintegrasikan class `Database` untuk mengelola koneksi dan operasi database serta class `Form` untuk membangun formulir secara dinamis. Aplikasi juga menerapkan konsep modular dengan memisahkan file berdasarkan fungsinya, yaitu `class`, `module`, dan `template`.
 
-Fitur utama aplikasi adalah pengelolaan data barang (CRUD), yang meliputi:
+Fitur utama aplikasi adalah pengelolaan data barang (*CRUD*), yang meliputi:
+
 - Menampilkan daftar barang.
 - Menambahkan data barang.
 - Mengubah data barang.
@@ -29,6 +30,7 @@ Fitur utama aplikasi adalah pengelolaan data barang (CRUD), yang meliputi:
 ## 2. Kebutuhan Perangkat
 
 Perangkat lunak yang dibutuhkan:
+
 - **Web Server:** Apache (XAMPP).
 - **Bahasa Pemrograman:** PHP.
 - **Database:** MySQL/MariaDB.
@@ -49,9 +51,9 @@ Ikuti langkah-langkah berikut:
 7. Sesuaikan konfigurasi database pada file `config.php`.
 8. Buka aplikasi melalui browser.
 
-Alamat aplikasi:
+**Alamat aplikasi:**
 
-`http://localhost/projek-mrkadafi/projek/pemrograman_web/lab10_php_oop/index.php/barang/index`
+`http://localhost/projek-mrkadafi/projek/pemrograman_web/lab10_php_oop/`
 
 ## 4. Konfigurasi Database
 
@@ -75,6 +77,7 @@ $config = [
 Class `Database` pada folder `class/` menggunakan konfigurasi tersebut untuk menghubungkan aplikasi dengan database melalui MySQLi.
 
 Tabel `data_barang` memiliki kolom:
+
 - `id_barang`
 - `nama`
 - `kategori`
@@ -138,82 +141,117 @@ Berikut route yang digunakan dalam aplikasi:
 | `/artikel/tambah` | Menambahkan artikel |
 | `/artikel/ubah` | Mengubah artikel |
 
-Route diproses melalui `index.php` menggunakan mekanisme whitelist untuk membatasi halaman yang dapat diakses.
+Route diproses melalui `index.php` menggunakan mekanisme *whitelist* untuk membatasi halaman yang dapat diakses.
 
 ## 7. Langkah Pengujian
 
-Pengujian dilakukan untuk memastikan seluruh fitur aplikasi berjalan dengan baik.
+Pengujian dilakukan untuk memastikan seluruh fitur aplikasi berjalan dengan baik sesuai fungsinya.
 
 ### 7.1 Pengujian Koneksi Database
-- Jalankan Apache dan MySQL.
-- Pastikan database `latihan1` dapat diakses.
-- Buka aplikasi melalui browser.
-- Pastikan data barang berhasil ditampilkan.
+
+Langkah-langkah pengujian:
+
+1. Jalankan Apache dan MySQL melalui XAMPP.
+2. Pastikan database `latihan1` dapat diakses.
+3. Buka aplikasi melalui browser.
+4. Pastikan data barang berhasil ditampilkan.
+
+**Dokumentasi pengujian:**
 
 ![Pengujian Koneksi Database](screenshots/tampilan_awal_db.png)
 
-![Pengujian Koneksi Database](screenshots/tampilan_awal.png)
+![Tampilan Awal Aplikasi](screenshots/tampilan_awal.png)
 
 ### 7.2 Pengujian Tambah Data
-- Buka menu tambah barang.
-- Isi nama, kategori, harga jual, harga beli, dan stok.
-- Unggah gambar barang jika diperlukan.
-- Simpan data.
-- Pastikan data baru muncul pada daftar barang.
 
-![Pengujian Tambah Data](screenshots/tambah_data.png)
+Langkah-langkah pengujian:
 
-![Pengujian Tambah Data](screenshots/hasil_tambah_data.png)
+1. Buka menu tambah barang.
+2. Isi nama, kategori, harga jual, harga beli, dan stok.
+3. Unggah gambar barang jika diperlukan.
+4. Simpan data.
+5. Pastikan data baru muncul pada daftar barang.
+
+**Dokumentasi pengujian:**
+
+![Form Tambah Data](screenshots/tambah_data.png)
+
+![Hasil Tambah Data](screenshots/hasil_tambah_data.png)
 
 ### 7.3 Pengujian Ubah Data
-- Pilih salah satu barang.
-- Klik tombol ubah.
-- Perbarui informasi barang.
-- Simpan perubahan.
-- Pastikan data berhasil diperbarui.
 
-![Pengujian Ubah Data](screenshots/ubah_data.png)
+Langkah-langkah pengujian:
 
-![Pengujian Ubah Data](screenshots/hasil_ubah_data.png)
+1. Pilih salah satu barang.
+2. Klik tombol **Ubah**.
+3. Perbarui informasi barang.
+4. Simpan perubahan.
+5. Pastikan data berhasil diperbarui.
 
-![Pengujian Ubah Data](screenshots/hasil_ubah_data_db.png)
+**Dokumentasi pengujian:**
+
+![Form Ubah Data](screenshots/ubah_data.png)
+
+![Hasil Ubah Data](screenshots/hasil_ubah_data.png)
+
+![Hasil Perubahan pada Database](screenshots/hasil_ubah_data_db.png)
 
 ### 7.4 Pengujian Hapus Data
-- Pilih barang yang akan dihapus.
-- Klik tombol hapus.
-- Konfirmasi penghapusan.
-- Pastikan data tidak lagi muncul pada daftar barang.
 
-![Pengujian Hapus Data](screenshots/hapus_data.png)
+Langkah-langkah pengujian:
 
-![Pengujian Hapus Data](screenshots/hasil_hapus_data.png)
+1. Pilih barang yang akan dihapus.
+2. Klik tombol **Hapus**.
+3. Konfirmasikan penghapusan data.
+4. Pastikan data tidak lagi muncul pada daftar barang.
 
-![Pengujian Hapus Data](screenshots/hasil_hapus_data_db.png)
+**Dokumentasi pengujian:**
+
+![Konfirmasi Hapus Data](screenshots/hapus_data.png)
+
+![Hasil Hapus Data](screenshots/hasil_hapus_data.png)
+
+![Hasil Penghapusan pada Database](screenshots/hasil_hapus_data_db.png)
 
 ### 7.5 Pengujian Routing
-- Akses setiap route yang tersedia.
-- Pastikan halaman yang diminta dapat ditampilkan.
-- Coba akses route yang tidak terdaftar.
-- Pastikan aplikasi menampilkan halaman 404.
 
-Daftar Artikel:
-`http://localhost/projek-mrkadafi/projek/pemrograman_web/lab10_php_oop/index.php/artikel/index`
+Pengujian routing dilakukan untuk memastikan setiap route dapat diakses sesuai konfigurasi serta aplikasi dapat menangani route yang tidak terdaftar.
 
-Tambah Artikel:
-`http://localhost/projek-mrkadafi/projek/pemrograman_web/lab10_php_oop/index.php/artikel/tambah`
+Langkah-langkah pengujian:
 
-Daftar Barang:
+1. Akses setiap route yang tersedia melalui browser.
+2. Pastikan halaman yang diminta berhasil ditampilkan.
+3. Coba akses route yang tidak terdaftar.
+4. Pastikan aplikasi menampilkan halaman **404 (Page Not Found)**.
+
+**Daftar Artikel:**
+
+`http://localhost/projek-mrkadafi/projek/pemrograman_web/lab10_php_oop/artikel/index`
+
+**Tambah Artikel:**
+
+`http://localhost/projek-mrkadafi/projek/pemrograman_web/lab10_php_oop/artikel/tambah`
+
+**Daftar Barang:**
+
 `http://localhost/projek-mrkadafi/projek/pemrograman_web/lab10_php_oop/barang/index`
 
-Form Tambah Barang:
+**Form Tambah Barang:**
+
 `http://localhost/projek-mrkadafi/projek/pemrograman_web/lab10_php_oop/barang/tambah`
 
-Ubah Barang:
-`http://localhost/projek-mrkadafi/projek/pemrograman_web/lab10_php_oop/index.php/barang/ubah?id=11`
-`http://localhost/projek-mrkadafi/projek/pemrograman_web/lab10_php_oop/index.php/barang/ubah?id=12`
-`http://localhost/projek-mrkadafi/projek/pemrograman_web/lab10_php_oop/index.php/barang/ubah?id=9`
+**Ubah Barang:**
 
-Route Yang Tidak Terdaftar:
+```text
+http://localhost/projek-mrkadafi/projek/pemrograman_web/lab10_php_oop/barang/ubah?id=11
+http://localhost/projek-mrkadafi/projek/pemrograman_web/lab10_php_oop/barang/ubah?id=12
+http://localhost/projek-mrkadafi/projek/pemrograman_web/lab10_php_oop/barang/ubah?id=9
+```
+
+**Route yang Tidak Terdaftar:**
+
 `http://localhost/projek-mrkadafi/projek/pemrograman_web/lab10_php_oop/admin/rahasia`
 
-![Route Yang Tidak Terdaftar](screenshots/route_tidak_terdaftar.png)
+**Dokumentasi Pengujian 404:**
+
+![Pengujian Route yang Tidak Terdaftar](screenshots/route_tidak_terdaftar.png)
